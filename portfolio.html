@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pranjal Tanwar - Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f6ff;
+        }
+
+      
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin: 5px 0;
+        }
+
+        
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about img {
+            width: 130px;
+            border-radius: 50%;
+        }
+
+       
+        ul {
+            padding-left: 20px;
+        }
+
+        
+        .project {
+            background-color: #eef3ff;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .contact button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        
+        @media (max-width: 600px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Pranjal Tanwar</h1>
+    <p>B.Tech CSE Student | Graphic Era University</p>
+    <p>Aspiring Software Engineer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    <section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+        <div class="images">
+            <img src="photo1.jpg" alt="My Photo 1">
+            <img src="photo2.jpg" alt="My Photo 2">
+        </div>
+
+        <p>
+            Hello! I am currently pursuing B.Tech in Computer Science Engineering 
+            from Graphic Era University. I am learning programming, web development 
+            and database management. I enjoy building simple projects to improve 
+            my skills and my goal is to become a Software Engineer.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>B.Tech CSE – Graphic Era University (2023–2027)</li>
+        <li>Class 12 – 76% (Universal Academy)</li>
+        <li>Class 10 – 87% (Universal Academy)</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>Programming: C, C++, Java (Basics)</li>
+        <li>Web: HTML, CSS, Basic JavaScript</li>
+        <li>Database: MySQL</li>
+        <li>Tools: Git, GitHub, VS Code</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Crime Record Management System</h3>
+        <p>
+            A simple database project to store and manage crime records using MySQL.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Source-to-Source Translator</h3>
+        <p>
+            A mini compiler project that converts one programming language code into another.
+        </p>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+    </div>
+
+    <p>Email: pranjaltanwar7@gmail.com</p>
+    <p>Phone: 7017670991</p>
+</section>
+
+<footer>
+    <p>© 2026 Pranjal Tanwar | AICTE Portfolio Task</p>
+</footer>
+
+</body>
+</html>
